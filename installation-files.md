@@ -1,3 +1,10 @@
+### Version R140
+
+| Application | Version | Download |
+|---|---|---|
+| **CukCuk Mobile Sales** | R140.0.0.3 | [Download](https://github.com/CukCuk-US/CukCuk-US/releases/download/R140/Sales_US_140_0_0_3.apk) |
+| **CukCuk Mobile Kiosk** | R140.0.0.3| [Download](https://github.com/CukCuk-US/CukCuk-US/releases/download/R140/Kiosk_US_140_0_0_3.apk) |
+
 ### Version R139
 
 | Application | Version | Download |
