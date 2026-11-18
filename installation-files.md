@@ -1,3 +1,16 @@
+### Version R142
+
+| Application | Version | Download |
+|---|---|---|
+| **CukCuk Mobile Sales** | R142.0.0.3 | [Download](https://github.com/CukCuk-US/CukCuk-US/releases/download/R142/Sales_US_142_0_0_0.apk) |
+| **CukCuk Mobile KDS** | R142.0.0.1| [Download](https://github.com/CukCuk-US/CukCuk-US/releases/download/R142/Sales_US_142_0_0_1.apk) |
+
+### Version R141
+
+| Application | Version | Download |
+|---|---|---|
+| **CukCuk Mobile Sales** | R141.0.0.5 | [Download](https://github.com/CukCuk-US/CukCuk-US/releases/download/R141/Sales_US_141_0_0_5.apk) |
+
 ### Version R140
 
 | Application | Version | Download |
