@@ -2,7 +2,7 @@
 
 | Application | Version | Download |
 |---|---|---|
-| **CukCuk Mobile Sales** | R144.0.0.0 | [Download](https://github.com/CukCuk-US/CukCuk-US/releases/download/R144/Sales_US_144_0_0.apk) |
+| **CukCuk Mobile Sales** | R144.0.0.0 | [Download](https://github.com/CukCuk-US/CukCuk-US/releases/download/R144/Sales_US_144_0_0_0.apk) |
 | **CukCuk Mobile Kiosk** | R144.0.0.0 | [Download](https://github.com/CukCuk-US/CukCuk-US/releases/download/R144/Kiosk_US_144_0_0_0.apk) |
 | **CukCuk Mobile Manager** | R144.0.0.0| [Download](https://github.com/CukCuk-US/CukCuk-US/releases/download/R144/Manager_US_144_0_0_0.apk) |
 
