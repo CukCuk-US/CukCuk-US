@@ -24,9 +24,9 @@ To download a file, simply click the corresponding link. If you encounter any is
 
 | Application | Version | Download |
 |---|---|---|
-| **CukCuk Mobile Sales** | R144.0.0.0 | [Download](https://github.com/CukCuk-US/CukCuk-US/releases/download/R144/Sales_US_144_0_0.apk) |
-| **CukCuk Mobile Kiosk** | R144.0.0.0| [Download](https://github.com/CukCuk-US/CukCuk-US/releases/download/R144/Kiosk_US_144_0_0_0.apk) |
-| **CukCuk Mobile KDS** | R139.0.0.0 | [Download](https://github.com/CukCuk-US/CukCuk-US/releases/download/R139/KDS_US_139_0_0_0.apk) |
+| **CukCuk Mobile Sales** | R142.0.0.0 | [Download](https://github.com/CukCuk-US/CukCuk-US/releases/download/R142/Sales_US_142_0_0_0.apk) |
+| **CukCuk Mobile Kiosk** | R140.0.0.3| [Download](https://github.com/CukCuk-US/CukCuk-US/releases/download/R140/Kiosk_US_140_0_0_3.apk) |
+| **CukCuk Mobile KDS** | R142.0.0.1| [Download](https://github.com/CukCuk-US/CukCuk-US/releases/download/R142/Sales_US_142_0_0_1.apk) |
 | **CukCuk Mobile Manager** | R144.0.0.0 | [Download](https://github.com/CukCuk-US/CukCuk-US/releases/download/R144/Manager_US_144_0_0_0.apk) |
 
 
